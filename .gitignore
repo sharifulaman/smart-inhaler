@@ -17,3 +17,4 @@ weights/
 # generated or personal data (rebuild with training/make_synthetic.py)
 data/synthetic_inhaler/
 data/backgrounds/
+.venv-train/
